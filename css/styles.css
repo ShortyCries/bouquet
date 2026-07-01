@@ -154,12 +154,11 @@ ul {
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid transparent;
   transition: var(--transition);
-}
-
-.header--scrolled {
   border-bottom-color: var(--grey-soft);
   box-shadow: var(--shadow-soft);
 }
+
+
 
 .nav {
   display: flex;
